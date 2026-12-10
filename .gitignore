@@ -1,3 +1,3 @@
 olist/
 *.csv
-*.pbix
+__pycache__/

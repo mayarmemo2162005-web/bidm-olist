@@ -37,3 +37,20 @@ Requirements: SQL Server (Express) + SSMS, Python 3 with `pandas`, `numpy`, `sql
 | Rows with `distance_km` = NULL | 536 |
 
 The reference Late Rate for the whole project is **6.79%**, calculated at the order level. A row-level average gives 6.61%, which is not the official figure.
+
+### Restoring the Database (`olist_dw.bak`)
+
+Team members can restore the pre-built `olist_dw` database directly in **SQL Server Management Studio (SSMS)** from the `olist_dw.bak` backup file rather than opening it as a regular file.
+
+1. **Download `olist_dw.bak` from the Repository**
+   - Open the project repository on GitHub and download `olist_dw.bak` (along with the project files) into a clear local folder on your machine.
+   - *Verification:* Confirm that `olist_dw.bak` is saved locally on your device.
+
+2. **Open SSMS and Connect to SQL Server**
+   - Launch **SQL Server Management Studio (SSMS)** and connect to your local SQL Server instance.
+   - *Verification:* The **Databases** node appears in **Object Explorer** on the left pane.
+
+3. **Restore the Database Backup**
+   - Right-click **Databases** and select **Restore Database...**.
+   - Select **Device**, click the browse button (`...`), click **Add**, select the downloaded `olist_dw.bak` file, and click **OK** twice to confirm.
+   - *Verification:* A restore success message appears, and the `olist_dw` database along with its tables is listed under **Databases**.

@@ -1,1 +1,82 @@
-dashboard
+## 📊 Interactive Power BI Dashboard (`06_dashboards/olist_dashboard.pbix`)
+
+An interactive 3-page business intelligence report built in **Microsoft Power BI Desktop** to analyze Brazilian e-commerce sales, logistics bottlenecks, and seller/product performance.
+
+### 1. Data Model & Custom Theme
+
+* **Star Schema Architecture:** Built on `Fact_Orders` connected via 1-to-many relationships to five dimension tables: `Dim_Date`, `Dim_Time`, `Dim_Customer`, `Dim_Seller`, and `Dim_Product`.
+* **Brazil States Lookup Table (`Brazil_States`):** Created a dedicated state mapping table (27 Brazilian states + Federal District) linking two-letter state abbreviations (`customer_state`, e.g., `SP`, `RJ`, `AL`, `MA`) to their full official names (`Full_State_Name` / `Full_State_Brazil`, e.g., `"Alagoas, Brazil"`) and related to `Dim_Customer` (1-to-many) to ensure accurate geocoding on Azure Map without international collisions.
+* **Custom Theme (`06_dashboards/olist_full_auto_theme.json`):** Styled with a custom Dark Navy & Cyan JSON theme featuring unified KPI cards, dark backgrounds, high-contrast cyan data bars, and global cross-filtering slicers (`Year` and `Customer State`).
+
+---
+
+### 2. DAX Measures & Geographic Mapping
+
+#### Geographic Disambiguation (`Dim_Customer` / `Brazil_States`)
+
+To ensure **Azure Map** accurately geocodes Brazilian states within Brazil (categorized as *State or Province* under Data Category), state codes were mapped to full state names with country context:
+
+```dax
+Full_State_Brazil = RELATED(Brazil_States[Full_State_Name]) & ", Brazil"
+```
+*(Or via calculated column disambiguation: `Full_State_Brazil = Dim_Customer[customer_state] & ", Brazil"`)*
+
+#### Core Metrics (`_Measures` Table)
+
+All core KPIs were centralized in a dedicated `_Measures` table:
+
+```dax
+Total Orders = DISTINCTCOUNT(Fact_Orders[order_id])
+
+Total Revenue = SUM(Fact_Orders[total_order_value])
+
+AOV = DIVIDE([Total Revenue], [Total Orders], 0)
+
+Late Orders = CALCULATE([Total Orders], Fact_Orders[is_late] = 1)
+
+Late Rate = DIVIDE([Late Orders], [Total Orders], 0)
+
+Avg Delivery Days = AVERAGE(Fact_Orders[delivery_days])
+
+Avg Review Score = AVERAGE(Fact_Orders[review_score])
+
+Active Sellers = DISTINCTCOUNT(Fact_Orders[seller_id])
+
+Active Products = DISTINCTCOUNT(Fact_Orders[product_id])
+```
+
+---
+
+### 3. Dashboard Pages & Key Insights
+
+#### Page 1: Executive Overview
+
+Provides a high-level snapshot of commercial performance and overall fulfillment efficiency:
+
+* **KPI Cards:** **R$ 13.18M** Total Revenue | **96K** Total Orders | **137.00** Average Order Value (AOV) | **6.79%** Overall Late Delivery Rate (~7K late orders).
+* **Monthly Revenue & Orders Trend (Line & Clustered Column Chart):** Tracks monthly revenue bars against order volume trends, revealing peak revenue in **May**, a sharp seasonal dip in **September–October**, and a **November** rebound.
+* **Top 10 Categories by Revenue (Clustered Bar Chart):** Led by `health_beauty` (**R$ 1.23M**), `watches_gifts` (**R$ 1.16M**), and `bed_bath_table` (**R$ 1.02M**).
+
+#### Page 2: Geographic Delays
+
+Pinpoints regional logistics bottlenecks across Brazilian states:
+
+* **KPI Cards:** **6.79%** Late Rate | **7K** Late Orders | **12.07** Avg Delivery Days | **4.16** Avg Review Score.
+* **Late Delivery Rate by State (Azure Map):** Configured with `Full_State_Brazil` as **Location** and scaled by `[Late Rate]` in **Size** (bubble size) to visually highlight severe delay clusters in northern and northeastern regions compared to southern hubs.
+* **Top 10 States by Late Delivery Rate (Clustered Bar Chart):** Ranks states by delay severity, led by **AL (21.46%)**, **MA (17.53%)**, and **SE (15.36%)**—more than triple the national average.
+
+#### Page 3: Product & Seller Performance
+
+Evaluates marketplace breadth and the impact of shipping speed on customer satisfaction:
+
+* **KPI Cards:** **2.945K** Active Sellers | **32.079K** Active Products | **4.16** Avg Review Score | **12.07** Avg Delivery Days.
+* **Delivery Speed vs. Customer Review Score by Category (Scatter Chart):** Plots `Avg Delivery Days` against `Avg Review Score` across categories, demonstrating a negative correlation where longer transit times lower customer ratings.
+* **Top 10 Product Categories by Late Delivery Rate (Clustered Bar Chart):** Highlights fulfillment-sensitive categories led by `furniture_mattress_and_upholstery`, `home_comfort_2`, and `audio`.
+
+---
+
+### 4. Deliverables & How to Run
+
+* **Interactive Report:** Open `06_dashboards/olist_dashboard.pbix` in **Power BI Desktop** and use the top `Year` and `Customer State` dropdown slicers on any page to filter metrics dynamically.
+* **Static Export:** View the exported 3-page report directly in `06_dashboards/olist_dashboard.pdf`.
+* **Theme File:** Reusable JSON theme stored at `06_dashboards/olist_full_auto_theme.json`.

@@ -75,7 +75,7 @@ Evaluates marketplace breadth and the impact of shipping speed on customer satis
 
 ---
 
-### 4. Deliverables & How to Run
-* **Interactive Report:** Open `06_dashboards/Olist_dashboard.pbix` in **Power BI Desktop** and use the top `Year` and `Customer State` dropdown slicers on any page to filter metrics dynamically.
-* **Static Export:** View the exported 3-page report directly in `06_dashboards/Olist_dashboard Power Bi.pdf`.
-* **Theme File:** Reusable JSON theme stored at `06_dashboards/olist_full_auto_theme.json`.
+## 4. Deliverables & How to Run
+- **Interactive Report:** Open `06_dashboards/Olist_dashboard.pbix` in Power BI Desktop and use the top `year` and `customer_state` dropdown slicers on any page to filter metrics dynamically.
+- **Dashboard Screenshots:** View the exported dashboard page captures in `06_dashboards/Images/` (`01_executive_overview.png`, `02_geographic_delays.png`, and `03_product_seller_performance.png`).
+- **Theme File:** Reusable JSON theme stored at `06_dashboards/olist_full_auto_theme.json`.

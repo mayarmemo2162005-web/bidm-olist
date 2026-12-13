@@ -1,4 +1,4 @@
-## 📊 Interactive Power BI Dashboard (`06_dashboards/olist_dashboard.pbix`)
+## 📊 Interactive Power BI Dashboard 
 
 An interactive 3-page business intelligence report built in **Microsoft Power BI Desktop** to analyze Brazilian e-commerce sales, logistics bottlenecks, and seller/product performance.
 

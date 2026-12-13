@@ -82,6 +82,7 @@ Your browser opens at http://localhost:8501.
 ```
 .
 ├── app.py                  # the whole dashboard, commented step by step
+├──images                   #sample of screenshots from the dashboard
 ├── requirements.txt        # libraries to install
 ├── .streamlit/
 │   └── config.toml         # colours and theme

@@ -21,6 +21,45 @@ Full_State_Brazil = RELATED(Brazil_States[Full_State_Name]) & ", Brazil"
 ```
 *(Or via calculated column disambiguation: `Full_State_Brazil = Dim_Customer[customer_state] & ", Brazil"`)*
 
+### Geographic Disambiguation (`Full_State_Brazil`)
+
+To prevent Brazilian 2-letter state codes (such as `AL`, `PA`, and `MA`) from colliding with U.S. state abbreviations in Azure Maps, a calculated column **`Full_State_Brazil`** was created in `Dim_Customer` (and categorized as *State or Province*) to map each code to its full Brazilian state name:
+
+```dax
+Full_State_Brazil = 
+SWITCH(
+    Dim_Customer[customer_state],
+    "AC", "Acre, Brazil",
+    "AL", "Alagoas, Brazil",
+    "AP", "Amapá, Brazil",
+    "AM", "Amazonas, Brazil",
+    "BA", "Bahia, Brazil",
+    "CE", "Ceará, Brazil",
+    "DF", "Distrito Federal, Brazil",
+    "ES", "Espírito Santo, Brazil",
+    "GO", "Goiás, Brazil",
+    "MA", "Maranhão, Brazil",
+    "MT", "Mato Grosso, Brazil",
+    "MS", "Mato Grosso do Sul, Brazil",
+    "MG", "Minas Gerais, Brazil",
+    "PA", "Pará, Brazil",
+    "PB", "Paraíba, Brazil",
+    "PR", "Paraná, Brazil",
+    "PE", "Pernambuco, Brazil",
+    "PI", "Piauí, Brazil",
+    "RJ", "Rio de Janeiro, Brazil",
+    "RN", "Rio Grande do Norte, Brazil",
+    "RS", "Rio Grande do Sul, Brazil",
+    "RO", "Rondônia, Brazil",
+    "RR", "Roraima, Brazil",
+    "SC", "Santa Catarina, Brazil",
+    "SP", "São Paulo, Brazil",
+    "SE", "Sergipe, Brazil",
+    "TO", "Tocantins, Brazil",
+    Dim_Customer[customer_state] & ", Brazil"
+)
+
+
 #### Core Metrics (`_Measures` Table)
 
 All core KPIs were centralized in a dedicated `_Measures` table:

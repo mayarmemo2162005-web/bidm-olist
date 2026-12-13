@@ -58,7 +58,7 @@ SWITCH(
     "TO", "Tocantins, Brazil",
     Dim_Customer[customer_state] & ", Brazil"
 )
-
+```
 
 #### Core Metrics (`_Measures` Table)
 

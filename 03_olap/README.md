@@ -18,7 +18,7 @@ real benefit at this size.
 
 ### How to run
 1. Restore `olist_dw.bak` (or build the warehouse with `01_create_dw.sql` + `etl_olist.py`).
-2. Open `02_olap_operations.sql` in SSMS and run each query block separately (F5).
+2. Open `01_olap_operations.sql` in SSMS and run each query block separately (F5).
 3. Optional: `python olap_olist.py` runs the same operations and saves the results as CSV files
    in `olap_output/`. Edit the `SERVER` variable in the script if your instance name differs.
 

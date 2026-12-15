@@ -36,7 +36,12 @@ real benefit at this size.
 
 ### Key findings
 * [Slice] [e.g. 2017 revenue grew from X in January to Y in November.]
-* ![alt text](https://github.com/mayarmemo2162005-web/bidm-olist/tree/91b945fb169cdbda853ba6eee8684472e8d2a286/03_olap/Screenshot/slice.png)
+* <img width="743" height="254" alt="slice" src="https://github.com/user-attachments/assets/5c9cb8ef-49a5-4e90-a89e-b8eedea59cee" />
 * [Roll-Up] [e.g. average delay and late rate by year, and the worst month.]
+* <img width="661" height="464" alt="roll-up" src="https://github.com/user-attachments/assets/2facbc74-4303-43af-9559-2b34d0a224fd" />
 * [Drill-Down] [e.g. region X has the highest late rate, driven by state Y and cities Z.]
+* <img width="560" height="540" alt="drill down " src="https://github.com/user-attachments/assets/ea42ce90-f20f-442e-a6d6-e8788d555105" />
+<img width="988" height="640" alt="drill down state" src="https://github.com/user-attachments/assets/f4d90908-8e08-410b-9c7d-ac7bd13393de" />
 * [Pivot] [e.g. late rate peaks in month M across most states.]olap
+* <img width="853" height="537" alt="pivot revenue" src="https://github.com/user-attachments/assets/341fa7de-aeaa-42d5-90ae-b98e68afe882" />
+<img width="990" height="541" alt="pivot late_rate" src="https://github.com/user-attachments/assets/9a6a4e9e-e8b5-41e6-b672-cedfd876d927" />

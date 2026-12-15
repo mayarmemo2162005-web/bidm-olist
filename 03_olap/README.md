@@ -38,18 +38,18 @@ real benefit at this size.
 * [Slice] [e.g. In 2017, monthly orders grew from 750 (January) to a peak of 7,288 (November), and revenue from 111,798 to 987,648.]
 * <img width="743" height="254" alt="slice" src="https://github.com/user-attachments/assets/5c9cb8ef-49a5-4e90-a89e-b8eedea59cee" />
 * [Dice] [e.g. The highest-revenue combination is health_beauty in SP in 2018 (298,148).]
-*<img width="591" height="427" alt="dice" src="https://github.com/user-attachments/assets/c432702c-12c6-4dce-89bb-0b2f3e496193" />
+* <img width="591" height="427" alt="dice" src="https://github.com/user-attachments/assets/c432702c-12c6-4dce-89bb-0b2f3e496193" />
 * [Roll-Up] [e.g.  Late Rate was 5.65% in 2017 and 7.73% in 2018 (January to August), 6.79% overall. The worst month was March 2018 (18.96%).]
 * <img width="661" height="464" alt="roll-up" src="https://github.com/user-attachments/assets/2facbc74-4303-43af-9559-2b34d0a224fd" />
 * [Drill-Down] [e.g. The Northeast has the highest Late Rate (12.76%), and AL is the highest state (21.46%). Within SP (4.50%), Campinas reaches 8.50%.]
-* Region
+ Region
 * <img width="316" height="131" alt="image" src="https://github.com/user-attachments/assets/a85cfbba-56a6-4c27-b24a-877d16d704ef" />
-* State
+ State
 * <img width="714" height="535" alt="image" src="https://github.com/user-attachments/assets/faaae216-637f-4d51-8d0b-6c5503e2afac" />
-* SP
+ SP
 * <img width="730" height="869" alt="image" src="https://github.com/user-attachments/assets/31790504-7268-4fb0-9af2-bc86355adb8e" />
 * [Pivot] [e.g. n 2017, November shows a rise in Late Rate across many states, for example RJ (25.99%). Small states fluctuate sharply because of low order counts.]
-* Revenue
+ Revenue
 * <img width="853" height="537" alt="pivot revenue" src="https://github.com/user-attachments/assets/341fa7de-aeaa-42d5-90ae-b98e68afe882" />
-* Late_rate
+ Late_rate
 * <img width="1056" height="605" alt="image" src="https://github.com/user-attachments/assets/506ace09-9911-4a43-a8a6-e259a7448cb2" />

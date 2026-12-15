@@ -1,5 +1,5 @@
-<<<<<<< HEAD
-=======
+
+
 ## 📊 Interactive Power BI Dashboard 
 
 An interactive 3-page business intelligence report built in **Microsoft Power BI Desktop** to analyze Brazilian e-commerce sales, logistics bottlenecks, and seller/product performance.

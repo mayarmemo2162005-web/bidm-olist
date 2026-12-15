@@ -44,4 +44,4 @@ real benefit at this size.
 <img width="988" height="640" alt="drill down state" src="https://github.com/user-attachments/assets/f4d90908-8e08-410b-9c7d-ac7bd13393de" />
 * [Pivot] [e.g. late rate peaks in month M across most states.]olap
 * <img width="853" height="537" alt="pivot revenue" src="https://github.com/user-attachments/assets/341fa7de-aeaa-42d5-90ae-b98e68afe882" />
-<img width="990" height="541" alt="pivot late_rate" src="https://github.com/user-attachments/assets/9a6a4e9e-e8b5-41e6-b672-cedfd876d927" />
+<img width="1056" height="605" alt="image" src="https://github.com/user-attachments/assets/506ace09-9911-4a43-a8a6-e259a7448cb2" />

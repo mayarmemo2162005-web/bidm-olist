@@ -16,7 +16,7 @@ are available in the shared Google Drive folder:
   there is no need to copy them.
 - **Reproducibility:** the clean tables and the EDA files can be created
   again by running the code in this repository.
-- **Clean repository:** it keeps only code, documents, and diagrams. The
+- **Clean repository:** it keeps only code, documents,outputs, some files and diagrams. The
   `.gitignore` file blocks `*.csv` on purpose.
 
 ### Where to put the files after downloading

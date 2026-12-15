@@ -42,7 +42,7 @@ real benefit at this size.
 * [Roll-Up] [e.g.  Late Rate was 5.65% in 2017 and 7.73% in 2018 (January to August), 6.79% overall. The worst month was March 2018 (18.96%).]
 * <img width="661" height="464" alt="roll-up" src="https://github.com/user-attachments/assets/2facbc74-4303-43af-9559-2b34d0a224fd" />
 * [Drill-Down] [e.g. The Northeast has the highest Late Rate (12.76%), and AL is the highest state (21.46%). Within SP (4.50%), Campinas reaches 8.50%.]
- Region
+* Region
 * <img width="316" height="131" alt="image" src="https://github.com/user-attachments/assets/a85cfbba-56a6-4c27-b24a-877d16d704ef" />
  State
 * <img width="714" height="535" alt="image" src="https://github.com/user-attachments/assets/faaae216-637f-4d51-8d0b-6c5503e2afac" />

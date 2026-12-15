@@ -36,6 +36,7 @@ real benefit at this size.
 
 ### Key findings
 * [Slice] [e.g. 2017 revenue grew from X in January to Y in November.]
+* ![Project Screenshot](screenshot/slice.png)
 * [Roll-Up] [e.g. average delay and late rate by year, and the worst month.]
 * [Drill-Down] [e.g. region X has the highest late rate, driven by state Y and cities Z.]
 * [Pivot] [e.g. late rate peaks in month M across most states.]olap

@@ -17,7 +17,7 @@ are available in the shared Google Drive folder:
 - **Reproducibility:** the clean tables and the EDA files can be created
   again by running the code in this repository.
 - **Clean repository:** it keeps only code, documents, and diagrams. The
-  `.gitignore` file blocks `*.csv` and `*.pbix` on purpose.
+  `.gitignore` file blocks `*.csv` on purpose.
 
 ### Where to put the files after downloading
 - Raw files: `olist/` (next to the ETL script)
